@@ -1,7 +1,7 @@
-# Check-in Aula - Version con Persistencia (CSV) - Entrega lista
+# Check-in Aula - Version con Persistencia (CSV) 
 
 Autor: Vanessa Ingold
-Entrega individual: jueves 13 de noviembre de 2025 – 11:00 (GMT-3, Uruguay)
+
 
 Este proyecto compila por consola y admite --gui. Implementa persistencia simple con CSV (data/inscripciones.csv).
 
